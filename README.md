@@ -11,102 +11,48 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+##PROCEDURE:
+1.	Open Fusion 360, create a New Design, and set the document units to mm.
+2.	Select Create > Create Sketch and choose the XY (base) plane.
+ 
+<img width="307" height="259" alt="image" src="https://github.com/user-attachments/assets/03ade312-a7d2-4e09-96c1-233700c6bb90" />
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+3.	Base plate: draw two circles of radius 18 mm with their centres 56 mm apart, join them with tangent lines, and draw a diameter 18 mm hole concentric with each circle.
+4.	Use Modify > Trim  to remove the unwanted sketch lines. Trim removes overlapping or unwanted line segments up to the nearest intersection.
+ <img width="307" height="127" alt="image" src="https://github.com/user-attachments/assets/4804861a-1e8f-465d-b8be-d4c60a9e8d76" />
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+Trim command
+5.	Mirror (optional, for symmetric features): go to Create > Mirror, click Objects and select the sketch curves to copy, click Mirror Line and select a sketch line or construction line, then click OK. Symmetry constraints keep both sides equal.
+6.	Click Finish Sketch on the right side of the toolbar.
+ <img width="438" height="341" alt="image" src="https://github.com/user-attachments/assets/ee1ccb1d-eccf-4f9e-9a10-ffb622629d9c" />
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+7.	Select the sketch profile and use Extrude to give the base plate a thickness of 8 mm.
+ <img width="597" height="370" alt="image" src="https://github.com/user-attachments/assets/c82034d1-69ac-40db-b89f-b95de8c5db93" />
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+Extrude command
+8.	 Start a new sketch on the top face of the base plate, draw a 40 × 10 mm rectangle along the back edge and extrude it by 32 mm.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+ <img width="563" height="413" alt="image" src="https://github.com/user-attachments/assets/356b4fa5-354f-457f-a179-1182f0ff6f2f" />
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+9.	Top arm: start a sketch on the top face of the post. Draw a Ø30 mm circle with its centre 52 mm from the post, join it to the 40 mm post width with tangent lines, and add a Ø20 mm hole. Extrude the arm by 10 mm.
+10.	Rib: sketch the triangular rib on the side face of the post, 12 mm thick, and extrude it (or use Create > Rib) so that it joins the post and the base plate.
+11.	Save the design using Ctrl+S.
+12.	Select Design > Drawing > From Design.
+13.	Choose the drawing type and orientation as Manual and Landscape respectively.
+<img width="816" height="416" alt="image" src="https://github.com/user-attachments/assets/713237c2-22ac-4640-8796-b911a515d1b9" />
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+ 
+14.	Place the base view of the bracket on the sheet, add the top and side projected viewsand an isometric view, then add the dimensions.
+OUTPUT:
+ 
+<img width="703" height="413" alt="image" src="https://github.com/user-attachments/assets/2cc4dc01-9d75-42c5-9c58-998f569ce7df" />
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+![Uploading image.png…]()
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
-
-Output:
-
-## RESULT: 
-Thus, the 3D model is created from given isometric drawing.
-
+ 
+RESULT:
+Thus the given isometric sketch of the bracket is modelled and drafted using the Fusion 360 tool.
 
